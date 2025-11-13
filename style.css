@@ -1,0 +1,140 @@
+
+ /* Dropdown menu */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: white;
+      min-width: 160px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: #333;
+      padding: 10px 15px;
+      text-decoration: none;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* Show dropdown on hover */
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+
+
+
+
+
+
+
+
+.section-title h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #2c3e50;
+}
+
+.card-body i {
+  transition: transform 0.3s ease;
+}
+.card-body:hover i {
+  transform: scale(1.2);
+}
+.about h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #2c3e50;
+}
+
+.about ul {
+  padding-left: 0;
+  list-style: none;
+}
+.about li {
+  margin-bottom: 10px;
+}
+.emergency h2 {
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.emergency .btn {
+  font-weight: 600;
+  border-radius: 50px;
+}
+.stats i {
+  transition: transform 0.3s ease;
+}
+.stats i:hover {
+  transform: scale(1.2);
+}
+.labs i {
+  vertical-align: middle;
+}
+.labs strong {
+  font-size: 1.1rem;
+}
+.icon-box i {
+  transition: transform 0.3s ease;
+}
+.icon-box:hover i {
+  transform: scale(1.2);
+}
+.icon-box i {
+  transition: transform 0.3s ease;
+}
+.icon-box:hover i {
+  transform: scale(1.2);
+}
+.department h3 {
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+.department i {
+  transition: transform 0.3s ease;
+}
+.department i:hover {
+  transform: scale(1.2);
+}
+.department h3 {
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+.department i {
+  transition: transform 0.3s ease;
+}
+.department i:hover {
+  transform: scale(1.2);
+}
+.testimonials .card {
+  border-radius: 10px;
+}
+.testimonials p {
+  font-size: 0.95rem;
+  color: #555;
+}
+.testimonials h5 {
+  font-weight: bold;
+}
+.card-img-top {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+.card-body h5 {
+  font-weight: bold;
+}
+.info-box i {
+  margin-right: 10px;
+}
+.info-box h5 {
+  margin-top: 10px;
+  font-weight: bold;
+}
